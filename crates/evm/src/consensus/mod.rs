@@ -1,7 +1,4 @@
-//! Tempo consensus implementation.
-
-#![cfg_attr(not(test), warn(unused_crate_dependencies))]
-#![cfg_attr(docsrs, feature(doc_cfg))]
+//! Static validation of tempo headers.
 
 mod error;
 
