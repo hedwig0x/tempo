@@ -140,66 +140,67 @@ tempo-telemetry-util = { path = "crates/telemetry-util", default-features = fals
 tempo-transaction-pool = { path = "crates/transaction-pool", default-features = false }
 tempo-validator-config = { path = "crates/validator-config", default-features = false }
 
-reth-basic-payload-builder = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-chainspec = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb", default-features = false }
-reth-cli = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-cli-commands = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-cli-runner = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-cli-util = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
+reth-basic-payload-builder = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-chainspec = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda", default-features = false }
+reth-cli = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-cli-commands = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-cli-runner = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-cli-util = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
 reth-codecs = { version = "0.3.0", default-features = false }
-reth-consensus = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-consensus-common = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-db = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-discv5 = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-db-api = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-e2e-test-utils = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-engine-local = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-engine-tree = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-errors = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-eth-wire-types = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-etl = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-ethereum-cli = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-ethereum-consensus = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-ethereum-engine-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-ethereum-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb", default-features = false }
-reth-execution-cache = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-execution-types = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-evm = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-evm-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-metrics = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-network-api = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-network-peers = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb", default-features = false }
-reth-node-api = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-node-builder = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-node-core = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-node-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-node-metrics = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-payload-builder = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-payload-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
+reth-consensus = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-consensus-common = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-db = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-discv5 = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-db-api = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-e2e-test-utils = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-engine-local = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-engine-tree = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-errors = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-eth-wire-types = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-etl = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-ethereum-cli = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-ethereum-consensus = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-ethereum-engine-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-ethereum-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda", default-features = false }
+reth-execution-cache = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-execution-types = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-evm = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-evm-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-metrics = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-network-api = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-network-peers = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda", default-features = false }
+reth-node-api = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-node-builder = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-node-core = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-node-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-node-metrics = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-payload-builder = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-payload-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
 reth-primitives-traits = { version = "0.3.1", default-features = false }
-reth-config = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-downloaders = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-provider = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-prune-types = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-rpc = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-rpc-api = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-rpc-builder = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-rpc-convert = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-rpc-eth-api = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-rpc-eth-types = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-rpc-server-types = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-stages = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-static-file = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-storage-api = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-tasks = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-tracing = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-transaction-pool = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-trie = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-trie-common = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
-reth-trie-db = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb" }
+reth-config = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-downloaders = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-provider = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-prune-types = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-qmdb = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-rpc = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-rpc-api = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-rpc-builder = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-rpc-convert = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-rpc-eth-api = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-rpc-eth-types = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-rpc-server-types = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-stages = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-static-file = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-storage-api = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-tasks = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-tracing = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-transaction-pool = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-trie = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-trie-common = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
+reth-trie-db = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda" }
 
-reth-revm = { git = "https://github.com/paradigmxyz/reth", rev = "1be17eb", features = [
+reth-revm = { git = "https://github.com/paradigmxyz/reth", rev = "f5434599160b4466e2def17818ae8e4347046cda", features = [
   "std",
   "optional-checks",
 ] }
