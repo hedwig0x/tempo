@@ -13104,6 +13104,7 @@ dependencies = [
  "arbitrary",
  "aws-lc-rs",
  "base64 0.22.1",
+ "blake3",
  "derive_more",
  "ed25519-consensus",
  "modular-bitfield",
