@@ -15,6 +15,7 @@
 #![cfg_attr(not(test), warn(unused_crate_dependencies))]
 #![cfg_attr(docsrs, feature(doc_cfg))]
 
+use reth_cli_runner::CliRunner;
 // tracy-client is an optional dependency activated by the `tracy` feature.
 // It is not used directly but must be present for the `ondemand` feature flag.
 #[cfg(feature = "tracy")]
@@ -52,7 +53,12 @@ use futures::{
     FutureExt as _,
     future::{Either, FusedFuture as _},
 };
-use reth_ethereum::{chainspec::EthChainSpec as _, cli::Commands, evm::revm::primitives::B256};
+use reth_ethereum::{
+    chainspec::EthChainSpec as _,
+    cli::Commands,
+    evm::revm::primitives::B256,
+    tasks::{RayonConfig, RuntimeConfig},
+};
 use reth_ethereum_cli::Cli;
 use reth_network_api::Peers;
 use reth_network_peers::pk2id;
@@ -550,7 +556,23 @@ fn main() -> eyre::Result<()> {
     let components =
         |spec: Arc<TempoChainSpec>| (TempoEvmConfig::new(spec.clone()), TempoConsensus::new(spec));
 
-    cli.run_with_components::<TempoNode>(components, async move |builder, args| {
+    let runtime_config = match &cli.command {
+        Commands::Node(command) => RuntimeConfig::default().with_rayon(RayonConfig {
+            reserved_cpu_cores: command.engine.reserved_cpu_cores,
+            proof_storage_worker_threads: command.engine.storage_worker_count,
+            proof_account_worker_threads: command.engine.account_worker_count,
+            prewarming_threads: Some(32),
+            ..Default::default()
+        }),
+        _ => RuntimeConfig::default().with_rayon(RayonConfig {
+            prewarming_threads: Some(32),
+            ..Default::default()
+        }),
+    };
+    let runner = CliRunner::try_with_runtime_config(runtime_config)
+        .wrap_err("failed to build execution runtime")?;
+
+    cli.with_runner_and_components::<TempoNode>(runner, components, async move |builder, args| {
         let faucet_args = args.faucet_args.clone();
         let validator_key = args
             .consensus
