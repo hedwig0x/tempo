@@ -1,5 +1,11 @@
 # Changelog
 
+## `tempo-primitives@1.8.0`
+
+### Patch Changes
+
+- Reject channel reserve payment-lane calls with malformed Tempo signature encodings. (by @0xrusowsky, [#4383](https://github.com/tempoxyz/tempo/pull/4383))
+
 ## `tempo-primitives@1.7.3`
 
 

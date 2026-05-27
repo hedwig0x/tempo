@@ -1,5 +1,8 @@
 # Changelog
 
+## `tempo-alloy@1.8.0`
+
+
 ## `tempo-alloy@1.7.3`
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # Changelog
 
+## `tempo-contracts@1.8.0`
+
+### Minor Changes
+
+- Reject channel reserve payment-lane calls with malformed Tempo signature encodings. (by @0xrusowsky, [#4383](https://github.com/tempoxyz/tempo/pull/4383))
+- Added TIP-1059 discounted gas pricing for pure payment transfers that fit within the SSTORE_SET gas cap. Introduced `is_discounted_payment_call` helper, `TEMPO_T6_DISCOUNTED_PAYMENT_GAS_PRICE` constant, and applied the discounted effective gas price in both EVM execution and RPC receipt conversion when T6 is active. (by @0xrusowsky, [#4383](https://github.com/tempoxyz/tempo/pull/4383))
+
 ## `tempo-contracts@1.7.3`
 
 
