@@ -2,7 +2,10 @@
 
 use alloy_evm::error::InvalidTxError;
 use alloy_primitives::{Address, U256};
-use revm::context::result::{EVMError, ExecutionResult, HaltReason, InvalidTransaction};
+use revm::{
+    context::result::{EVMError, ExecutionResult, HaltReason, InvalidTransaction},
+    interpreter::InstructionResult,
+};
 use tempo_primitives::transaction::{KeyAuthorizationChainIdError, KeychainVersionError};
 
 /// Tempo-specific invalid transaction errors.
@@ -51,7 +54,9 @@ pub enum TempoInvalidTransaction {
     /// Transaction cannot be included after validBefore timestamp.
     ///
     /// Tempo transactions can specify a validBefore field to restrict when they can be included.
-    #[error("transaction expired: current block timestamp {current} >= validBefore {valid_before}")]
+    #[error(
+        "transaction expired: current block timestamp {current} >= validBefore {valid_before}"
+    )]
     ValidBefore {
         /// The current block timestamp.
         current: u64,
@@ -398,6 +403,12 @@ pub enum TempoHaltReason {
     SubblockTxFeePayment,
 }
 
+impl From<InstructionResult> for TempoHaltReason {
+    fn from(value: InstructionResult) -> Self {
+        Self::Ethereum(value.into())
+    }
+}
+
 #[cfg(feature = "rpc")]
 impl reth_rpc_eth_types::error::api::FromEvmHalt<TempoHaltReason>
     for reth_rpc_eth_types::EthApiError
@@ -426,10 +437,9 @@ mod tests {
         let err = FeePaymentError::InsufficientAmmLiquidity {
             fee: U256::from(1000),
         };
-        assert!(
-            err.to_string()
-                .contains("insufficient liquidity in FeeAMM pool")
-        );
+        assert!(err
+            .to_string()
+            .contains("insufficient liquidity in FeeAMM pool"));
 
         let err = FeePaymentError::InsufficientFeeTokenBalance {
             fee: U256::from(1000),
